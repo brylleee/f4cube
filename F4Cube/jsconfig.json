@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "moduleResolution": "node",
+    "types": [
+      "@nativescript/types",
+      "@nativescript/types-android" 
+    ]
+  },
+  "exclude": [
+    "node_modules",
+    "platforms",
+    "hooks"
+  ]
+}

@@ -1,0 +1,149 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo">
+    <ActionBar title="F4 Cube" icon="~/images/f4cube.png" />
+
+    <GridLayout rows="*, auto">
+        <ScrollView>
+
+            <StackLayout
+                row="0">
+                <ContentView height="15"></ContentView>
+
+                <Label
+                    text="Non-interactives"
+                    class="label" />
+
+                <GridLayout
+                    columns="*,*"
+                    rows="*,*,*"
+                    class="grid"
+                    width="100%">
+
+                    <FlexboxLayout
+                        id="flow"
+                        row="0"
+                        col="0"
+                        class="btn"
+                        flexDirection="column"
+                        height="120"
+                        tap="onButtonTap"
+                        touch="onButtonTouch">
+                        <Image
+                            src="~/images/wave.png"
+                            class="btn-image" />
+                        <Label
+                            text="Flow"
+                            class="label" />
+                    </FlexboxLayout>
+
+                    <FlexboxLayout
+                        id="breathe"
+                        row="0"
+                        col="1"
+                        class="btn"
+                        flexDirection="column"
+                        height="120"
+                        tap="onButtonTap"
+                        touch="onButtonTouch">
+                        <Image
+                            src="~/images/breathe.png"
+                            class="btn-image" />
+                        <Label
+                            text="Breathe"
+                            class="label" />
+                    </FlexboxLayout>
+
+                    <FlexboxLayout
+                        id="rain"
+                        row="1"
+                        col="0"
+                        class="btn"
+                        flexDirection="column"
+                        height="120"
+                        tap="onButtonTap"
+                        touch="onButtonTouch">
+                        <Image
+                            src="~/images/rain.png"
+                            class="btn-image" />
+                        <Label
+                            text="Rain"
+                            class="label" />
+                    </FlexboxLayout>
+
+                    <FlexboxLayout
+                        id="towerlight"
+                        row="1"
+                        col="1"
+                        class="btn"
+                        flexDirection="column"
+                        height="120"
+                        tap="onButtonTap"
+                        touch="onButtonTouch">
+                        <Image
+                            src="~/images/towerlight.png"
+                            class="btn-image" />
+                        <Label
+                            text="Towerlight"
+                            class="label" />
+                    </FlexboxLayout>
+                
+                </GridLayout>
+
+                <ContentView height="20"></ContentView>
+
+                <Label
+                    text="Interactives"
+                    class="label" />
+
+                <GridLayout
+                    columns="*,*"
+                    rows="*"
+                    class="grid"
+                    width="100%">
+
+                    <FlexboxLayout
+                        id="volume"
+                        row="0"
+                        col="0"
+                        class="btn"
+                        flexDirection="column"
+                        height="120"
+                        tap="onButtonTap"
+                        touch="onButtonTouch">
+                        <Image
+                            src="~/images/volume.png"
+                            class="btn-image" />
+                        <Label
+                            text="Volume"
+                            class="label" />
+                    </FlexboxLayout>
+
+                    <FlexboxLayout
+                        id="movement"
+                        row="0"
+                        col="1"
+                        class="btn"
+                        flexDirection="column"
+                        height="120"
+                        tap="onButtonTap"
+                        touch="onButtonTouch">
+                        <Image
+                            src="~/images/movement.png"
+                            class="btn-image" />
+                        <Label
+                            text="Movement"
+                            class="label" />
+                    </FlexboxLayout>
+
+                </GridLayout>
+
+            </StackLayout>
+
+        </ScrollView>
+
+        <StackLayout row="1">
+            <Label
+                horizontalAlignment="center" 
+                text="aldrin | alisha | brylle | eldovin | venice" />
+        </StackLayout>
+     </GridLayout>
+</Page>
